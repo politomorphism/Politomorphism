@@ -1,20 +1,53 @@
-Politomorphism proposes a computational framework for studying political dynamics as a coupled system of symbolic resonance, cognitive frame change, institutional entropy, fragmentation, symbolic coherence, and legitimacy dynamics. Rather than treating these processes as isolated phenomena, the framework operationalizes them as interacting components and tests their empirical relationships using longitudinal and cross-national data.
+# Politomorphism
 
-The seven components are at different stages of empirical validation; the framework should therefore be understood as an evolving research program rather than a fully validated unified theory.
+**Computational Political Anthropology · Research update · 28 December 2026**
 
-**Serban Gabriel Florin** | I.Researcher | Hannover, Germany  
+How much political change can disappear inside an average? In a panel of 540 annual transitions, institutional averages alone establish 150 crossings of a 0.010 movement threshold. Keeping both components reveals **173**. The latest working paper asks what else a researcher loses when simplifying a political archive.
+
+[Research synthesis · WP VI–XII](RESEARCH.md) · [Read WP XII v0.2](https://www.academia.edu/185047382/What_Information_Is_Lost_When_Political_Indicators_Are_Removed_Mathematical_Separability_Partial_Identification_and_Measurement_Robustness_in_the_Politomorphism_Framework) · [Read WP XI v0.3](https://www.academia.edu/184987783/What_Counts_as_a_Meaning_of_Democracy_First_mentions_multiple_answers_and_the_urban_rural_divide_in_36_countries) · [Quick start](#quick-start)
+
+**Gabriel Florin Șerban** · Independent researcher · Hannover, Germany  
 ORCID: [0009-0000-2266-3356](https://orcid.org/0009-0000-2266-3356) | SSRN: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10601216 
 OSF: [10.17605/OSF.IO/HYDNZ](https://doi.org/10.17605/OSF.IO/HYDNZ) | GitHub: [github.com/politomorphism](https://github.com/politomorphism)  
-ResearchGate: [Serban-Gabriel-Florin](https://www.researchgate.net/profile/Serban-Gabriel-Florin) | Academia.edu: [SerbanGabrielFlorin](https://independent.academia.edu/SerbanGabrielFlorin) | Google Scholar: [profile](https://scholar.google.com/citations?user=XibM3X0AAAAJ&hl=en)  
+ResearchGate: [Serban-Gabriel-Florin](https://www.researchgate.net/profile/Serban-Gabriel-Florin) | Academia.edu: [Gabriel Florin Șerban](https://independentresearcher.academia.edu/GabrielFlorin%C8%98erban) | Google Scholar: [profile](https://scholar.google.com/citations?user=XibM3X0AAAAJ&hl=en)  
 Substack: [profserban.substack.com](https://profserban.substack.com) | License: CC BY 4.0
 
 ---
+
+## What the research measures
+
+The **ontology** defines eleven properties of political systems, symbols and public figures. The **Engine** contains seven computational components. A component can contribute to several research questions. The diagram shows which operational scores WP XII examines in each archive.
+
+```mermaid
+flowchart TD
+    R["Measurement register v0.4"] --> I["Systems · I1–I4"]
+    R --> S["Symbols · S1–S4"]
+    R --> P["Public figures · P1–P3"]
+    I --> A["I1 stability and I4 checks"]
+    S --> B["S3 diversity and S4 differentiation"]
+    P --> C["P1 repeated choices"]
+    A --> V["V-Dem · 27 countries"]
+    B --> F["Afrobarometer · 36 countries"]
+    C --> L["Romania · 4 bills"]
+```
+
+The remaining six scores enter the formal analysis only in WP XII. These cover adaptive recovery (I2), vulnerability (I3), resonance (S1), persistence (S2), perceived credibility (P2) and the attribution effect (P3).
+
+**What the evidence supports.** In 2,048 constructed cases, each of the eleven scores can differ while the other ten remain fixed. This rules out universal exact recovery under the stated measurement rules. How often such cases occur, how well the scores capture their concepts and whether they improve forecasts remain separate empirical questions.
+
+| Recent working paper | Result | Interpretation |
+|---|---|---|
+| X · Repeated legislative votes | Romanian deputies repeated 776 of 861 choices. | Where both forecasts applied, the earlier vote beat the peer majority by 2.17 percentage points. |
+| XI · Meanings of democracy | Equal division across answers lowered urban–rural differentiation in 32 of 36 countries. | The counting rule matters. Respondents’ own priorities remain unknown. |
+| XII · Information loss | Parliamentary group totals narrowed the possible repeat count from 558–807 to 739–786. | Interval contraction fell from 81.1% to 47.6% when one bill was excluded. |
+
+The three applications use different populations. They cannot establish a joint causal model. [See the score definitions, deletion test, robustness checks and proposed next tests](RESEARCH.md).
 
 ## What is the Politomorphism Engine?
 
 The Politomorphism Engine is a seven-component computational framework for analyzing political dynamics through symbolic resonance, cognitive frame evolution, institutional entropy, and legitimacy dynamics. It is the empirical core of **Politomorphism** — a paradigm in Computational Political Anthropology (CPA) developed by **Serban Gabriel Florin** as independent research (2024–2026).
 
-The Engine models a closed feedback cycle:
+The proposed feedback cycle is a research hypothesis. The individual components are at different stages of evaluation.
 
 ```
 MC(t) → CMG(t) → SRM(t) → EEF(t) → PFM(t) → ISC(t) → LDE(t) → MC(t+1)
@@ -75,11 +108,11 @@ Politomorphism/
 | # | Code | Name | Status | SSRN |
 |---|------|------|--------|------|
 | 1 | MC | Metapolitical Calibration | ⚠️ June 2026 estimates not reproducible; module reconstructed, β not identified at 12 quarters | This repo |
-| 2 | CMG | Cognitive Morphogenesis | ⚠️ Romania 2024–2026 results, reproduced from this repo (CMG v1.1); γ interval cut at the search bound | This repo |
+| 2 | CMG | Cognitive Maturation Gradient (see naming note) | ⚠️ Romania 2024–2026 results, reproduced from this repo (CMG v1.1); γ interval cut at the search bound | This repo |
 | 3 | SRM | Social Resonance Model | ✅ 25 symbols, R²=0.770 | 6348318 |
 | 4 | EEF | Entropic Equilibrium Function | ⚠️ Provisional — α=0.8116 validated on original 3 countries; 6-country extension (Estonia/Slovakia/Serbia) in progress, see the Data Integrity Note (PDF not yet in this repository) | 6677579 |
 | 5 | PFM | Political Fragmentation Model | ✅ Published | 6729899 |
-| 6 | ISC | Symbolic Coherence Index | ✅ Null result documented | 6826140 |
+| 6 | ISC | Institutional Symbolic Coherence | ✅ Null result documented | 6826140 |
 | 7 | LDE | Legitimacy Dynamics Engine | ❌ Pre-registered confirmatory test returned the opposite sign | 6850362 |
 
 ## Component 1 — MC: Metapolitical Calibration
@@ -127,7 +160,7 @@ the lower bound 0 for four of the five actors, which removes the W·I(t) term, a
 
 ---
 
-## Component 2 — CMG: Cognitive Morphogenesis
+## Component 2 — CMG: Cognitive Maturation Gradient
 
 ```
 C_A(t+1) = C_A(t) + α_A × (S_A(t) − C_A(t)) + γ × SRM_A(t)
@@ -166,7 +199,7 @@ Reproduced exactly from `cmg_run.py` and the data in this repository (18 Novembe
 
 **Companion working paper:** *Operationalizing the Cognitive Maturation Gradient (CMG): A Transparent Measurement Framework, with Evidence from Romania (2005–2018)* documents a fully sourced, independently reproducible protocol (Eurostat tertiary-education series + WVS/EVS survey waves) for the national-level E(t)/T(t)/K(t)/C(t) trajectory — distinct from, and complementary to, the bloc-polarization application above. It fixes source selection, a mechanical shock-coding rule, theoretical-bound normalization, equal-weight defaults with a 3×3 sensitivity analysis, and introduces a formal **transition-zone rule** (|C(t) − τ| ≤ δ) for interpreting stage classifications near numeric thresholds, now part of CMG's general definition.
 
-*Naming note:* the component is **Cognitive Morphogenesis** (bloc frame polarization); the companion paper uses the name *Cognitive Maturation Gradient* for the national-level measurement. The two share the abbreviation CMG; a single name is to be chosen by the author.
+**Naming note.** The national measurement framework uses Cognitive Maturation Gradient. Earlier bloc-polarization work used Cognitive Morphogenesis. Both use the abbreviation CMG. The two applications use different observations and their estimates are not interchangeable.
 
 ---
 
@@ -234,7 +267,9 @@ Formal theory of fragmentation propagation. Published SSRN 6729899.
 
 ---
 
-## Component 6 — ISC: Symbolic Coherence Index
+## Component 6 — ISC: Institutional Symbolic Coherence
+
+The earlier electoral application used the name *Symbolic Coherence Index*. Its results below refer to that specification.
 
 ```
 ISC_A(t) = 0.5 · CMP_A(t) + 0.5 · CI_A(t)
@@ -287,7 +322,7 @@ Remaining: 2014, 2018, and a recalculation of the existing single Orbán point o
 - OSF pre-registration for prospective predictions
 
 ---
-## Latest addition — Defensive Audit Layer (propaganda-technique detection)
+## Defensive Audit Layer (propaganda-technique detection)
 
 **Status: 🔬 Early-stage / exploratory (2026). Two working papers, both corrected to v2 after independent reproduction audits.**
 
@@ -309,6 +344,8 @@ A classification score is **not** a validated measure of "manipulation density,"
 **Code & papers:** [github.com/politomorphism/politomorphism-defense](https://github.com/politomorphism/politomorphism-defense) — Working Paper I (transparent baseline) and Working Paper II (leakage-corrected transformer comparison), both v2 (corrected).
 
 ## Citation
+
+For the measurement register and the latest archive comparisons, cite [Working Paper XII v0.2](RESEARCH.md#verification-and-citation). The following references cover earlier components and applications.
 Archer, M. S. (1995). Realist Social Theory: The Morphogenetic Approach. Cambridge University Press.
 
 Blei, D. M., Ng, A. Y., & Jordan, M. I. (2003). Latent Dirichlet allocation. Journal of Machine Learning Research, 3, 993–1022.
