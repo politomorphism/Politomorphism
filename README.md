@@ -1,8 +1,20 @@
 # Politomorphism
 
-**Computational Political Anthropology · Research update · 28 December 2026**
+**Computational Political Anthropology · Research update · 29 December 2026**
 
-How much political change can disappear inside an average? In a panel of 540 annual transitions, institutional averages alone establish 150 crossings of a 0.010 movement threshold. Keeping both components reveals **173**. The latest working paper asks what else a researcher loses when simplifying a political archive.
+### Working Paper XVI · v0.3 · 29 December 2026
+
+[When Institutional Recovery Is an Artefact of the Benchmark: Separating Domestic Improvement from Reference Deterioration Across 151 Countries](https://www.academia.edu/185097796/When_Institutional_Recovery_Is_an_Artefact_of_the_Benchmark_Separating_Domestic_Improvement_from_Reference_Deterioration_Across_151_Countries)
+
+Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
+
+In 20 of the 95 episodes in which the gap narrowed, the focal country's own index fell. The reference group fell further. The analysis separates domestic change, relative position and return to the pre-decline level.
+
+[Download the replication archive v0.5](research/WP-XVI/Politomorphism_I2_I3_v0.5.zip) · Extract the ZIP and follow README.md. Includes the 2005–2025 panel, C++ and Python code, tables and robustness checks. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
+
+### Earlier research
+
+How much political change can disappear inside an average? In a panel of 540 annual transitions, institutional averages alone establish 150 crossings of a 0.010 movement threshold. Keeping both components reveals **173**. Working Paper XII asks what else a researcher loses when simplifying a political archive.
 
 [Research synthesis · WP VI–XII](RESEARCH.md) · [Read WP XII v0.2](https://www.academia.edu/185047382/What_Information_Is_Lost_When_Political_Indicators_Are_Removed_Mathematical_Separability_Partial_Identification_and_Measurement_Robustness_in_the_Politomorphism_Framework) · [Read WP XI v0.3](https://www.academia.edu/184987783/What_Counts_as_a_Meaning_of_Democracy_First_mentions_multiple_answers_and_the_urban_rural_divide_in_36_countries) · [Quick start](#quick-start)
 
