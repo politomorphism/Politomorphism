@@ -10,7 +10,7 @@ Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
 
 In 20 of the 95 episodes in which the gap narrowed, the focal country's own index fell. The reference group fell further. The analysis separates domestic change, relative position and return to the pre-decline level.
 
-[Download the replication archive v0.5](research/WP-XVI/Politomorphism_I2_I3_v0.5.zip) · Extract the ZIP and follow README.md. Includes the 2005–2025 panel, C++ and Python code, tables and robustness checks. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
+[ResearchGate preprint](https://www.researchgate.net/publication/419992467_When_Institutional_Recovery_Is_an_Artefact_of_the_Benchmark_Separating_Domestic_Improvement_from_Reference_Deterioration_Across_151_Countries) · [DOI 10.13140/RG.2.2.28613.08161](https://doi.org/10.13140/RG.2.2.28613.08161) · [Download the replication archive v0.5](research/WP-XVI/Politomorphism_I2_I3_v0.5.zip) · Extract the ZIP and follow README.md. Includes the 2005–2025 panel, C++ and Python code, tables and robustness checks. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
 
 ### Earlier research
 
