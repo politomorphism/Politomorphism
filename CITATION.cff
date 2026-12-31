@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. Cite individual working papers by their own record."
+title: "Politomorphism: Computational Political Anthropology — research code and working papers"
+type: software
+authors:
+  - family-names: "Șerban"
+    given-names: "Gabriel Florin"
+    orcid: "https://orcid.org/0009-0000-2266-3356"
+repository-code: "https://github.com/politomorphism/Politomorphism"
+url: "https://politomorphism.org"
+license: CC-BY-4.0
+date-released: 2026-12-31
+keywords:
+  - computational political anthropology
+  - politomorphism
+  - political measurement
+  - V-Dem
+  - replication
+abstract: "Code, data and replication archives for the Politomorphism research programme in Computational Political Anthropology. Working papers are exploratory and not peer reviewed."

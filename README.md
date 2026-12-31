@@ -1,8 +1,18 @@
 # Politomorphism
 
-**Computational Political Anthropology · Research update · 29 December 2026**
+**Computational Political Anthropology · Research update · 31 December 2026**
 
-### Working Paper XVI · v0.3 · 29 December 2026
+### Working Paper XVII · v0.3 · 31 December 2026
+
+[When the Average Recovers: Do Judicial and Legislative Checks Recover Together?](https://www.academia.edu/185279769/When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together)
+
+Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
+
+A country can regain its earlier average level of executive oversight while one of its two checks stays weaker. In the V-Dem v16 panel of 151 countries, 261 declines in 104 units were followed for three years. The equal-weight mean returned to its earlier level in 39 windows. Both components returned in 19. The share of mean returns that hide a component deficit ranges from 38.5% to 66.7% across weights and baselines. Appendix A, new in v0.3, shows that a change of 0.001 per annual score is enough to move the masked share to either side of one half (41.7% to 62.5%). The claim that most recoveries are masked is therefore fragile.
+
+[ResearchGate preprint](https://www.researchgate.net/publication/420152140_When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [Academia.edu](https://www.academia.edu/185279769/When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [Download the replication archive v0.4](research/WP-XVII/Politomorphism_WP_XVII_Replication_v0.4.zip) · Extract the ZIP and follow README.md. Run `python verify.py`, then `python crosscheck.py`. For the stress test in Appendix A run `python stress.py`, then `python check_stress.py`. These scripts use the Python standard library only. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
+
+### Previous: Working Paper XVI · v0.3 · 29 December 2026
 
 [When Institutional Recovery Is an Artefact of the Benchmark: Separating Domestic Improvement from Reference Deterioration Across 151 Countries](https://www.academia.edu/185097796/When_Institutional_Recovery_Is_an_Artefact_of_the_Benchmark_Separating_Domestic_Improvement_from_Reference_Deterioration_Across_151_Countries)
 
@@ -67,6 +77,24 @@ MC(t) → CMG(t) → SRM(t) → EEF(t) → PFM(t) → ISC(t) → LDE(t) → MC(t
 
 ---
 
+## Politomorphism AI Lab
+
+The AI Lab is the working environment around the Engine. It has two parts: a dashboard that tracks the eleven ontology properties and the research papers, and a rented server where the author keeps an archive of political texts and runs analysis scripts. At the last check on 31 December 2026 the archive held 25,686 documents, including Romanian party and parliamentary texts and Bundestag speeches. Results from the lab that appear in the working papers, such as the repeated-vote count in WP X, come from scripts that can be rerun. Replication archives for each paper are published in [research/](research/) so that others can rerun the numbers without access to the server.
+
+![Politomorphism AI Lab dashboard, 29 December 2026](docs/ai-lab-dashboard.png)
+
+*The lab dashboard (Romanian interface), status of 29 December 2026. Of the eleven ontology properties, five are measured, two are started and four need participant data. The dashboard itself is private. Code and data for individual papers are published in this repository and in the replication archives.*
+
+---
+
+## How to cite
+
+If you use this repository, cite it as below, or use the "Cite this repository" button that GitHub builds from [CITATION.cff](CITATION.cff). Please cite individual working papers by their own record.
+
+> Șerban, G. F. (2026). *Politomorphism: Computational Political Anthropology — research code and working papers* [Computer software]. https://github.com/politomorphism/Politomorphism
+
+---
+
 ## Quick Start
 
 ```bash
@@ -100,6 +128,8 @@ Politomorphism/
 ├── pfm_survival/            # PFM-Survival training data and model
 ├── politomorf_pipeline/     # automated Romanian political media monitoring
 ├── scripts/                 # EEF longitudinal panel, Orbán 2010 probes, model code
+├── research/                # replication archives per working paper (WP-XVI, WP-XVII)
+├── docs/                    # images used in this README
 ├── legacy/                  # earlier SRM D results (spring 2026) and an earlier README
 ├── .github/workflows/       # reproducible runs of the audits and the Orbán 2010 steps
 ├── mc_component.py, mc_run.py                       # MC v2.0 (reconstructed module)
