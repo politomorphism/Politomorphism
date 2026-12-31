@@ -2,7 +2,17 @@
 
 **Computational Political Anthropology · Research update · 31 December 2026**
 
-### Working Paper XVII · v0.3 · 31 December 2026
+### Working Paper XVIII · v1.0 · 31 December 2026
+
+[Before Institutional Decline: Does the Gap Between Judicial and Legislative Checks Improve One-Year Forecasts?](https://www.academia.edu/185281189/Before_Institutional_Decline_Does_the_Gap_Between_Judicial_and_Legislative_Checks_Improve_One_Year_Forecasts)
+
+Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
+
+Two countries can have the same average level of checks on executive power while differing in how evenly courts and legislature constrain the executive. In 1,510 retrospective forecasts for 2016–2025 (V-Dem v16, 151 countries and territories), adding the absolute gap between the two indicators lowered Brier loss from 0.154453 to 0.153720, a relative gain of 0.47%. The gain was positive in three of ten years, and both country and time resampling ranges include zero. The pilot leaves the practical value of imbalance as a warning signal unresolved.
+
+[ResearchGate preprint](https://www.researchgate.net/publication/420152169_Before_Institutional_Decline_Does_the_Gap_Between_Judicial_and_Legislative_Checks_Improve_One-Year_Forecasts) · [Academia.edu](https://www.academia.edu/185281189/Before_Institutional_Decline_Does_the_Gap_Between_Judicial_and_Legislative_Checks_Improve_One_Year_Forecasts) · [DOI 10.5281/zenodo.25838292](https://doi.org/10.5281/zenodo.25838292) · Replication archive in preparation
+
+### Previous: Working Paper XVII · v0.3 · 31 December 2026
 
 [When the Average Recovers: Do Judicial and Legislative Checks Recover Together?](https://www.academia.edu/185279769/When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together)
 
@@ -10,7 +20,7 @@ Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
 
 A country can regain its earlier average level of executive oversight while one of its two checks stays weaker. In the V-Dem v16 panel of 151 countries, 261 declines in 104 units were followed for three years. The equal-weight mean returned to its earlier level in 39 windows. Both components returned in 19. The share of mean returns that hide a component deficit ranges from 38.5% to 66.7% across weights and baselines. Appendix A, new in v0.3, shows that a change of 0.001 per annual score is enough to move the masked share to either side of one half (41.7% to 62.5%). The claim that most recoveries are masked is therefore fragile.
 
-[ResearchGate preprint](https://www.researchgate.net/publication/420152140_When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [Academia.edu](https://www.academia.edu/185279769/When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [Download the replication archive v0.4](research/WP-XVII/Politomorphism_WP_XVII_Replication_v0.4.zip) · Extract the ZIP and follow README.md. Run `python verify.py`, then `python crosscheck.py`. For the stress test in Appendix A run `python stress.py`, then `python check_stress.py`. These scripts use the Python standard library only. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
+[ResearchGate preprint](https://www.researchgate.net/publication/420152140_When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [Academia.edu](https://www.academia.edu/185279769/When_the_Average_Recovers_Do_Judicial_and_Legislative_Checks_Recover_Together) · [DOI 10.5281/zenodo.25838358](https://doi.org/10.5281/zenodo.25838358) · [Download the replication archive v0.4](research/WP-XVII/Politomorphism_WP_XVII_Replication_v0.4.zip) · Extract the ZIP and follow README.md. Run `python verify.py`, then `python crosscheck.py`. For the stress test in Appendix A run `python stress.py`, then `python check_stress.py`. These scripts use the Python standard library only. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
 
 ### Previous: Working Paper XVI · v0.3 · 29 December 2026
 
@@ -20,13 +30,13 @@ Gabriel Florin Șerban · Exploratory working paper, not peer reviewed.
 
 In 20 of the 95 episodes in which the gap narrowed, the focal country's own index fell. The reference group fell further. The analysis separates domestic change, relative position and return to the pre-decline level.
 
-[ResearchGate preprint](https://www.researchgate.net/publication/419992467_When_Institutional_Recovery_Is_an_Artefact_of_the_Benchmark_Separating_Domestic_Improvement_from_Reference_Deterioration_Across_151_Countries) · [DOI 10.13140/RG.2.2.28613.08161](https://doi.org/10.13140/RG.2.2.28613.08161) · [Download the replication archive v0.5](research/WP-XVI/Politomorphism_I2_I3_v0.5.zip) · Extract the ZIP and follow README.md. Includes the 2005–2025 panel, C++ and Python code, tables and robustness checks. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
+[ResearchGate preprint](https://www.researchgate.net/publication/419992467_When_Institutional_Recovery_Is_an_Artefact_of_the_Benchmark_Separating_Domestic_Improvement_from_Reference_Deterioration_Across_151_Countries) · [DOI 10.13140/RG.2.2.28613.08161](https://doi.org/10.13140/RG.2.2.28613.08161) · [Zenodo 10.5281/zenodo.25838400](https://doi.org/10.5281/zenodo.25838400) · [Download the replication archive v0.5](research/WP-XVI/Politomorphism_I2_I3_v0.5.zip) · Extract the ZIP and follow README.md. Includes the 2005–2025 panel, C++ and Python code, tables and robustness checks. Data and derived tables retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) attribution to [V-Dem v16](https://doi.org/10.23696/vdemds26) via Our World in Data.
 
 ### Earlier research
 
 How much political change can disappear inside an average? In a panel of 540 annual transitions, institutional averages alone establish 150 crossings of a 0.010 movement threshold. Keeping both components reveals **173**. Working Paper XII asks what else a researcher loses when simplifying a political archive.
 
-[Research synthesis · WP VI–XII](RESEARCH.md) · [Read WP XII v0.2](https://www.academia.edu/185047382/What_Information_Is_Lost_When_Political_Indicators_Are_Removed_Mathematical_Separability_Partial_Identification_and_Measurement_Robustness_in_the_Politomorphism_Framework) · [Read WP XI v0.3](https://www.academia.edu/184987783/What_Counts_as_a_Meaning_of_Democracy_First_mentions_multiple_answers_and_the_urban_rural_divide_in_36_countries) · [Quick start](#quick-start)
+[Research synthesis · WP VI–XII](RESEARCH.md) · [Read WP XII v0.2](https://www.academia.edu/185047382/What_Information_Is_Lost_When_Political_Indicators_Are_Removed_Mathematical_Separability_Partial_Identification_and_Measurement_Robustness_in_the_Politomorphism_Framework) · [Read WP XI v0.3](https://www.academia.edu/184987783/What_Counts_as_a_Meaning_of_Democracy_First_mentions_multiple_answers_and_the_urban_rural_divide_in_36_countries) ([Zenodo 10.5281/zenodo.25839148](https://doi.org/10.5281/zenodo.25839148)) · [Quick start](#quick-start)
 
 **Gabriel Florin Șerban** · Independent researcher · Hannover, Germany  
 ORCID: [0009-0000-2266-3356](https://orcid.org/0009-0000-2266-3356) | SSRN: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10601216 
